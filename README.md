@@ -7,7 +7,7 @@ Hey, I'm Christopher. I'm a software developer co-op at **Bravella Health** and 
 Legend says a koi that swims all the way up the waterfall turns into a dragon. I'm somewhere mid-waterfall.
 
 <p>
-  <a href="https://christopherkiige.github.io/Portfolio/"><img src="assets/btn-portfolio.svg" height="34" alt="Portfolio"></a>
+  <a href="https://christopherkiige.dev"><img src="assets/btn-portfolio.svg" height="34" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/christopher-kiige-193620313/"><img src="assets/btn-linkedin.svg" height="34" alt="LinkedIn"></a>
   <a href="mailto:chriskiige21@gmail.com"><img src="assets/btn-email.svg" height="34" alt="Email"></a>
 </p>
