@@ -77,9 +77,11 @@ def render(days, total):
         shape = pad(0, 0, r, (w * 67 + wd * 41) % 360, color, None)
         if level == 4:
             shape += lotus(0, 0, 9)
-        times = f'0;{t:.4f};{t + .008:.4f};.95;1'
+        # Pads grow back a few seconds after being eaten, so the pond always stays readable.
+        back = min(t + .09, .965)
+        times = f'0;{t:.4f};{t + .008:.4f};{back:.4f};{back + .03:.4f};1'
         pads += (f'<g transform="translate({x} {y})"><g>{shape}<animateTransform attributeName="transform" type="scale" '
-                 f'values="1;1;0;0;1" keyTimes="{times}" dur="{CYCLE}s" repeatCount="indefinite"/></g>'
+                 f'values="1;1;0;0;1;1" keyTimes="{times}" dur="{CYCLE}s" repeatCount="indefinite"/></g>'
                  f'<circle r="0" fill="none" stroke="#cfe9e4" stroke-width="1.2" opacity="0">'
                  f'<animate attributeName="r" values="0;0;17;17" keyTimes="0;{t:.4f};{t + .045:.4f};1" dur="{CYCLE}s" repeatCount="indefinite"/>'
                  f'<animate attributeName="opacity" values="0;0;.6;0;0" keyTimes="0;{t:.4f};{t + .004:.4f};{t + .045:.4f};1" dur="{CYCLE}s" repeatCount="indefinite"/>'
